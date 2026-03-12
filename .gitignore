@@ -1,0 +1,13 @@
+node_modules/
+.superpowers/
+.claude/settings.local.json
+
+# 外部 clone 的 repos（不納入此 repo）
+anthropics-skills/
+composio-skills/
+haunchen-n8n-skills/
+mhattingpete-skills/
+michalparkola-skills/
+neolabhq-skills/
+obra-superpowers/
+sanjay-skills/
